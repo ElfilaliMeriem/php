@@ -1,0 +1,482 @@
+[
+    {
+        "id": "css_0001",
+        "topic": "selectors",
+        "type": "definition",
+        "question": "What is the definition of selectors in Css?"
+    },
+    {
+        "id": "css_0002",
+        "topic": "box model",
+        "type": "explanation",
+        "question": "Explain box model with a simple example for beginners."
+    },
+    {
+        "id": "css_0003",
+        "topic": "flexbox",
+        "type": "comparison",
+        "question": "Compare flexbox with another similar concept in Css."
+    },
+    {
+        "id": "css_0004",
+        "topic": "grid",
+        "type": "practice",
+        "question": "Give a practical exercise about grid."
+    },
+    {
+        "id": "css_0005",
+        "topic": "colors",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates colors in Css."
+    },
+    {
+        "id": "css_0006",
+        "topic": "typography",
+        "type": "definition",
+        "question": "What is the definition of typography in Css?"
+    },
+    {
+        "id": "css_0007",
+        "topic": "animations",
+        "type": "explanation",
+        "question": "Explain animations with a simple example for beginners."
+    },
+    {
+        "id": "css_0008",
+        "topic": "media queries",
+        "type": "comparison",
+        "question": "Compare media queries with another similar concept in Css."
+    },
+    {
+        "id": "css_0009",
+        "topic": "pseudo classes",
+        "type": "practice",
+        "question": "Give a practical exercise about pseudo classes."
+    },
+    {
+        "id": "css_0010",
+        "topic": "selectors",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates selectors in Css."
+    },
+    {
+        "id": "css_0011",
+        "topic": "box model",
+        "type": "definition",
+        "question": "What is the definition of box model in Css?"
+    },
+    {
+        "id": "css_0012",
+        "topic": "flexbox",
+        "type": "explanation",
+        "question": "Explain flexbox with a simple example for beginners."
+    },
+    {
+        "id": "css_0013",
+        "topic": "grid",
+        "type": "comparison",
+        "question": "Compare grid with another similar concept in Css."
+    },
+    {
+        "id": "css_0014",
+        "topic": "colors",
+        "type": "practice",
+        "question": "Give a practical exercise about colors."
+    },
+    {
+        "id": "css_0015",
+        "topic": "typography",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates typography in Css."
+    },
+    {
+        "id": "css_0016",
+        "topic": "animations",
+        "type": "definition",
+        "question": "What is the definition of animations in Css?"
+    },
+    {
+        "id": "css_0017",
+        "topic": "media queries",
+        "type": "explanation",
+        "question": "Explain media queries with a simple example for beginners."
+    },
+    {
+        "id": "css_0018",
+        "topic": "pseudo classes",
+        "type": "comparison",
+        "question": "Compare pseudo classes with another similar concept in Css."
+    },
+    {
+        "id": "css_0019",
+        "topic": "selectors",
+        "type": "practice",
+        "question": "Give a practical exercise about selectors."
+    },
+    {
+        "id": "css_0020",
+        "topic": "box model",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates box model in Css."
+    },
+    {
+        "id": "css_0021",
+        "topic": "flexbox",
+        "type": "definition",
+        "question": "What is the definition of flexbox in Css?"
+    },
+    {
+        "id": "css_0022",
+        "topic": "grid",
+        "type": "explanation",
+        "question": "Explain grid with a simple example for beginners."
+    },
+    {
+        "id": "css_0023",
+        "topic": "colors",
+        "type": "comparison",
+        "question": "Compare colors with another similar concept in Css."
+    },
+    {
+        "id": "css_0024",
+        "topic": "typography",
+        "type": "practice",
+        "question": "Give a practical exercise about typography."
+    },
+    {
+        "id": "css_0025",
+        "topic": "animations",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates animations in Css."
+    },
+    {
+        "id": "css_0026",
+        "topic": "media queries",
+        "type": "definition",
+        "question": "What is the definition of media queries in Css?"
+    },
+    {
+        "id": "css_0027",
+        "topic": "pseudo classes",
+        "type": "explanation",
+        "question": "Explain pseudo classes with a simple example for beginners."
+    },
+    {
+        "id": "css_0028",
+        "topic": "selectors",
+        "type": "comparison",
+        "question": "Compare selectors with another similar concept in Css."
+    },
+    {
+        "id": "css_0029",
+        "topic": "box model",
+        "type": "practice",
+        "question": "Give a practical exercise about box model."
+    },
+    {
+        "id": "css_0030",
+        "topic": "flexbox",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates flexbox in Css."
+    },
+    {
+        "id": "css_0031",
+        "topic": "grid",
+        "type": "definition",
+        "question": "What is the definition of grid in Css?"
+    },
+    {
+        "id": "css_0032",
+        "topic": "colors",
+        "type": "explanation",
+        "question": "Explain colors with a simple example for beginners."
+    },
+    {
+        "id": "css_0033",
+        "topic": "typography",
+        "type": "comparison",
+        "question": "Compare typography with another similar concept in Css."
+    },
+    {
+        "id": "css_0034",
+        "topic": "animations",
+        "type": "practice",
+        "question": "Give a practical exercise about animations."
+    },
+    {
+        "id": "css_0035",
+        "topic": "media queries",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates media queries in Css."
+    },
+    {
+        "id": "css_0036",
+        "topic": "pseudo classes",
+        "type": "definition",
+        "question": "What is the definition of pseudo classes in Css?"
+    },
+    {
+        "id": "css_0037",
+        "topic": "selectors",
+        "type": "explanation",
+        "question": "Explain selectors with a simple example for beginners."
+    },
+    {
+        "id": "css_0038",
+        "topic": "box model",
+        "type": "comparison",
+        "question": "Compare box model with another similar concept in Css."
+    },
+    {
+        "id": "css_0039",
+        "topic": "flexbox",
+        "type": "practice",
+        "question": "Give a practical exercise about flexbox."
+    },
+    {
+        "id": "css_0040",
+        "topic": "grid",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates grid in Css."
+    },
+    {
+        "id": "css_0041",
+        "topic": "colors",
+        "type": "definition",
+        "question": "What is the definition of colors in Css?"
+    },
+    {
+        "id": "css_0042",
+        "topic": "typography",
+        "type": "explanation",
+        "question": "Explain typography with a simple example for beginners."
+    },
+    {
+        "id": "css_0043",
+        "topic": "animations",
+        "type": "comparison",
+        "question": "Compare animations with another similar concept in Css."
+    },
+    {
+        "id": "css_0044",
+        "topic": "media queries",
+        "type": "practice",
+        "question": "Give a practical exercise about media queries."
+    },
+    {
+        "id": "css_0045",
+        "topic": "pseudo classes",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates pseudo classes in Css."
+    },
+    {
+        "id": "css_0046",
+        "topic": "selectors",
+        "type": "definition",
+        "question": "What is the definition of selectors in Css?"
+    },
+    {
+        "id": "css_0047",
+        "topic": "box model",
+        "type": "explanation",
+        "question": "Explain box model with a simple example for beginners."
+    },
+    {
+        "id": "css_0048",
+        "topic": "flexbox",
+        "type": "comparison",
+        "question": "Compare flexbox with another similar concept in Css."
+    },
+    {
+        "id": "css_0049",
+        "topic": "grid",
+        "type": "practice",
+        "question": "Give a practical exercise about grid."
+    },
+    {
+        "id": "css_0050",
+        "topic": "colors",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates colors in Css."
+    },
+    {
+        "id": "css_0051",
+        "topic": "typography",
+        "type": "definition",
+        "question": "What is the definition of typography in Css?"
+    },
+    {
+        "id": "css_0052",
+        "topic": "animations",
+        "type": "explanation",
+        "question": "Explain animations with a simple example for beginners."
+    },
+    {
+        "id": "css_0053",
+        "topic": "media queries",
+        "type": "comparison",
+        "question": "Compare media queries with another similar concept in Css."
+    },
+    {
+        "id": "css_0054",
+        "topic": "pseudo classes",
+        "type": "practice",
+        "question": "Give a practical exercise about pseudo classes."
+    },
+    {
+        "id": "css_0055",
+        "topic": "selectors",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates selectors in Css."
+    },
+    {
+        "id": "css_0056",
+        "topic": "box model",
+        "type": "definition",
+        "question": "What is the definition of box model in Css?"
+    },
+    {
+        "id": "css_0057",
+        "topic": "flexbox",
+        "type": "explanation",
+        "question": "Explain flexbox with a simple example for beginners."
+    },
+    {
+        "id": "css_0058",
+        "topic": "grid",
+        "type": "comparison",
+        "question": "Compare grid with another similar concept in Css."
+    },
+    {
+        "id": "css_0059",
+        "topic": "colors",
+        "type": "practice",
+        "question": "Give a practical exercise about colors."
+    },
+    {
+        "id": "css_0060",
+        "topic": "typography",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates typography in Css."
+    },
+    {
+        "id": "css_0061",
+        "topic": "animations",
+        "type": "definition",
+        "question": "What is the definition of animations in Css?"
+    },
+    {
+        "id": "css_0062",
+        "topic": "media queries",
+        "type": "explanation",
+        "question": "Explain media queries with a simple example for beginners."
+    },
+    {
+        "id": "css_0063",
+        "topic": "pseudo classes",
+        "type": "comparison",
+        "question": "Compare pseudo classes with another similar concept in Css."
+    },
+    {
+        "id": "css_0064",
+        "topic": "selectors",
+        "type": "practice",
+        "question": "Give a practical exercise about selectors."
+    },
+    {
+        "id": "css_0065",
+        "topic": "box model",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates box model in Css."
+    },
+    {
+        "id": "css_0066",
+        "topic": "flexbox",
+        "type": "definition",
+        "question": "What is the definition of flexbox in Css?"
+    },
+    {
+        "id": "css_0067",
+        "topic": "grid",
+        "type": "explanation",
+        "question": "Explain grid with a simple example for beginners."
+    },
+    {
+        "id": "css_0068",
+        "topic": "colors",
+        "type": "comparison",
+        "question": "Compare colors with another similar concept in Css."
+    },
+    {
+        "id": "css_0069",
+        "topic": "typography",
+        "type": "practice",
+        "question": "Give a practical exercise about typography."
+    },
+    {
+        "id": "css_0070",
+        "topic": "animations",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates animations in Css."
+    },
+    {
+        "id": "css_0071",
+        "topic": "media queries",
+        "type": "definition",
+        "question": "What is the definition of media queries in Css?"
+    },
+    {
+        "id": "css_0072",
+        "topic": "pseudo classes",
+        "type": "explanation",
+        "question": "Explain pseudo classes with a simple example for beginners."
+    },
+    {
+        "id": "css_0073",
+        "topic": "selectors",
+        "type": "comparison",
+        "question": "Compare selectors with another similar concept in Css."
+    },
+    {
+        "id": "css_0074",
+        "topic": "box model",
+        "type": "practice",
+        "question": "Give a practical exercise about box model."
+    },
+    {
+        "id": "css_0075",
+        "topic": "flexbox",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates flexbox in Css."
+    },
+    {
+        "id": "css_0076",
+        "topic": "grid",
+        "type": "definition",
+        "question": "What is the definition of grid in Css?"
+    },
+    {
+        "id": "css_0077",
+        "topic": "colors",
+        "type": "explanation",
+        "question": "Explain colors with a simple example for beginners."
+    },
+    {
+        "id": "css_0078",
+        "topic": "typography",
+        "type": "comparison",
+        "question": "Compare typography with another similar concept in Css."
+    },
+    {
+        "id": "css_0079",
+        "topic": "animations",
+        "type": "practice",
+        "question": "Give a practical exercise about animations."
+    },
+    {
+        "id": "css_0080",
+        "topic": "media queries",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates media queries in Css."
+    }
+]

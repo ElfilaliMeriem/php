@@ -1,0 +1,30 @@
+{
+    "subject": "Css",
+    "lessons": [
+        {
+            "lesson_id": 1,
+            "lesson_title": "Introduction to CSS",
+            "lesson_explanation": "Introduction to CSS is a core topic in Css.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Introduction to CSS lets you write cleaner code.\n\nParagraph 3: Real-world example: Introduction to CSS is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Introduction to CSS."
+        },
+        {
+            "lesson_id": 2,
+            "lesson_title": "Selectors and Properties",
+            "lesson_explanation": "Selectors and Properties is a core topic in Css.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Selectors and Properties lets you write cleaner code.\n\nParagraph 3: Real-world example: Selectors and Properties is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Selectors and Properties."
+        },
+        {
+            "lesson_id": 3,
+            "lesson_title": "Box Model",
+            "lesson_explanation": "Box Model is a core topic in Css.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Box Model lets you write cleaner code.\n\nParagraph 3: Real-world example: Box Model is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Box Model."
+        },
+        {
+            "lesson_id": 4,
+            "lesson_title": "Flexbox",
+            "lesson_explanation": "Flexbox is a core topic in Css.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Flexbox lets you write cleaner code.\n\nParagraph 3: Real-world example: Flexbox is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Flexbox."
+        },
+        {
+            "lesson_id": 5,
+            "lesson_title": "Responsive Design",
+            "lesson_explanation": "Responsive Design is a core topic in Css.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Responsive Design lets you write cleaner code.\n\nParagraph 3: Real-world example: Responsive Design is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Responsive Design."
+        }
+    ]
+}

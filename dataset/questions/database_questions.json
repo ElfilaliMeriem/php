@@ -1,0 +1,542 @@
+[
+    {
+        "id": "database_0001",
+        "topic": "relational db",
+        "type": "definition",
+        "question": "What is the definition of relational db in Database?"
+    },
+    {
+        "id": "database_0002",
+        "topic": "er diagram",
+        "type": "explanation",
+        "question": "Explain er diagram with a simple example for beginners."
+    },
+    {
+        "id": "database_0003",
+        "topic": "normalization",
+        "type": "comparison",
+        "question": "Compare normalization with another similar concept in Database."
+    },
+    {
+        "id": "database_0004",
+        "topic": "keys",
+        "type": "practice",
+        "question": "Give a practical exercise about keys."
+    },
+    {
+        "id": "database_0005",
+        "topic": "constraints",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates constraints in Database."
+    },
+    {
+        "id": "database_0006",
+        "topic": "indexes",
+        "type": "definition",
+        "question": "What is the definition of indexes in Database?"
+    },
+    {
+        "id": "database_0007",
+        "topic": "transactions",
+        "type": "explanation",
+        "question": "Explain transactions with a simple example for beginners."
+    },
+    {
+        "id": "database_0008",
+        "topic": "views",
+        "type": "comparison",
+        "question": "Compare views with another similar concept in Database."
+    },
+    {
+        "id": "database_0009",
+        "topic": "stored procedures",
+        "type": "practice",
+        "question": "Give a practical exercise about stored procedures."
+    },
+    {
+        "id": "database_0010",
+        "topic": "backup",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates backup in Database."
+    },
+    {
+        "id": "database_0011",
+        "topic": "relational db",
+        "type": "definition",
+        "question": "What is the definition of relational db in Database?"
+    },
+    {
+        "id": "database_0012",
+        "topic": "er diagram",
+        "type": "explanation",
+        "question": "Explain er diagram with a simple example for beginners."
+    },
+    {
+        "id": "database_0013",
+        "topic": "normalization",
+        "type": "comparison",
+        "question": "Compare normalization with another similar concept in Database."
+    },
+    {
+        "id": "database_0014",
+        "topic": "keys",
+        "type": "practice",
+        "question": "Give a practical exercise about keys."
+    },
+    {
+        "id": "database_0015",
+        "topic": "constraints",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates constraints in Database."
+    },
+    {
+        "id": "database_0016",
+        "topic": "indexes",
+        "type": "definition",
+        "question": "What is the definition of indexes in Database?"
+    },
+    {
+        "id": "database_0017",
+        "topic": "transactions",
+        "type": "explanation",
+        "question": "Explain transactions with a simple example for beginners."
+    },
+    {
+        "id": "database_0018",
+        "topic": "views",
+        "type": "comparison",
+        "question": "Compare views with another similar concept in Database."
+    },
+    {
+        "id": "database_0019",
+        "topic": "stored procedures",
+        "type": "practice",
+        "question": "Give a practical exercise about stored procedures."
+    },
+    {
+        "id": "database_0020",
+        "topic": "backup",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates backup in Database."
+    },
+    {
+        "id": "database_0021",
+        "topic": "relational db",
+        "type": "definition",
+        "question": "What is the definition of relational db in Database?"
+    },
+    {
+        "id": "database_0022",
+        "topic": "er diagram",
+        "type": "explanation",
+        "question": "Explain er diagram with a simple example for beginners."
+    },
+    {
+        "id": "database_0023",
+        "topic": "normalization",
+        "type": "comparison",
+        "question": "Compare normalization with another similar concept in Database."
+    },
+    {
+        "id": "database_0024",
+        "topic": "keys",
+        "type": "practice",
+        "question": "Give a practical exercise about keys."
+    },
+    {
+        "id": "database_0025",
+        "topic": "constraints",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates constraints in Database."
+    },
+    {
+        "id": "database_0026",
+        "topic": "indexes",
+        "type": "definition",
+        "question": "What is the definition of indexes in Database?"
+    },
+    {
+        "id": "database_0027",
+        "topic": "transactions",
+        "type": "explanation",
+        "question": "Explain transactions with a simple example for beginners."
+    },
+    {
+        "id": "database_0028",
+        "topic": "views",
+        "type": "comparison",
+        "question": "Compare views with another similar concept in Database."
+    },
+    {
+        "id": "database_0029",
+        "topic": "stored procedures",
+        "type": "practice",
+        "question": "Give a practical exercise about stored procedures."
+    },
+    {
+        "id": "database_0030",
+        "topic": "backup",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates backup in Database."
+    },
+    {
+        "id": "database_0031",
+        "topic": "relational db",
+        "type": "definition",
+        "question": "What is the definition of relational db in Database?"
+    },
+    {
+        "id": "database_0032",
+        "topic": "er diagram",
+        "type": "explanation",
+        "question": "Explain er diagram with a simple example for beginners."
+    },
+    {
+        "id": "database_0033",
+        "topic": "normalization",
+        "type": "comparison",
+        "question": "Compare normalization with another similar concept in Database."
+    },
+    {
+        "id": "database_0034",
+        "topic": "keys",
+        "type": "practice",
+        "question": "Give a practical exercise about keys."
+    },
+    {
+        "id": "database_0035",
+        "topic": "constraints",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates constraints in Database."
+    },
+    {
+        "id": "database_0036",
+        "topic": "indexes",
+        "type": "definition",
+        "question": "What is the definition of indexes in Database?"
+    },
+    {
+        "id": "database_0037",
+        "topic": "transactions",
+        "type": "explanation",
+        "question": "Explain transactions with a simple example for beginners."
+    },
+    {
+        "id": "database_0038",
+        "topic": "views",
+        "type": "comparison",
+        "question": "Compare views with another similar concept in Database."
+    },
+    {
+        "id": "database_0039",
+        "topic": "stored procedures",
+        "type": "practice",
+        "question": "Give a practical exercise about stored procedures."
+    },
+    {
+        "id": "database_0040",
+        "topic": "backup",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates backup in Database."
+    },
+    {
+        "id": "database_0041",
+        "topic": "relational db",
+        "type": "definition",
+        "question": "What is the definition of relational db in Database?"
+    },
+    {
+        "id": "database_0042",
+        "topic": "er diagram",
+        "type": "explanation",
+        "question": "Explain er diagram with a simple example for beginners."
+    },
+    {
+        "id": "database_0043",
+        "topic": "normalization",
+        "type": "comparison",
+        "question": "Compare normalization with another similar concept in Database."
+    },
+    {
+        "id": "database_0044",
+        "topic": "keys",
+        "type": "practice",
+        "question": "Give a practical exercise about keys."
+    },
+    {
+        "id": "database_0045",
+        "topic": "constraints",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates constraints in Database."
+    },
+    {
+        "id": "database_0046",
+        "topic": "indexes",
+        "type": "definition",
+        "question": "What is the definition of indexes in Database?"
+    },
+    {
+        "id": "database_0047",
+        "topic": "transactions",
+        "type": "explanation",
+        "question": "Explain transactions with a simple example for beginners."
+    },
+    {
+        "id": "database_0048",
+        "topic": "views",
+        "type": "comparison",
+        "question": "Compare views with another similar concept in Database."
+    },
+    {
+        "id": "database_0049",
+        "topic": "stored procedures",
+        "type": "practice",
+        "question": "Give a practical exercise about stored procedures."
+    },
+    {
+        "id": "database_0050",
+        "topic": "backup",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates backup in Database."
+    },
+    {
+        "id": "database_0051",
+        "topic": "relational db",
+        "type": "definition",
+        "question": "What is the definition of relational db in Database?"
+    },
+    {
+        "id": "database_0052",
+        "topic": "er diagram",
+        "type": "explanation",
+        "question": "Explain er diagram with a simple example for beginners."
+    },
+    {
+        "id": "database_0053",
+        "topic": "normalization",
+        "type": "comparison",
+        "question": "Compare normalization with another similar concept in Database."
+    },
+    {
+        "id": "database_0054",
+        "topic": "keys",
+        "type": "practice",
+        "question": "Give a practical exercise about keys."
+    },
+    {
+        "id": "database_0055",
+        "topic": "constraints",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates constraints in Database."
+    },
+    {
+        "id": "database_0056",
+        "topic": "indexes",
+        "type": "definition",
+        "question": "What is the definition of indexes in Database?"
+    },
+    {
+        "id": "database_0057",
+        "topic": "transactions",
+        "type": "explanation",
+        "question": "Explain transactions with a simple example for beginners."
+    },
+    {
+        "id": "database_0058",
+        "topic": "views",
+        "type": "comparison",
+        "question": "Compare views with another similar concept in Database."
+    },
+    {
+        "id": "database_0059",
+        "topic": "stored procedures",
+        "type": "practice",
+        "question": "Give a practical exercise about stored procedures."
+    },
+    {
+        "id": "database_0060",
+        "topic": "backup",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates backup in Database."
+    },
+    {
+        "id": "database_0061",
+        "topic": "relational db",
+        "type": "definition",
+        "question": "What is the definition of relational db in Database?"
+    },
+    {
+        "id": "database_0062",
+        "topic": "er diagram",
+        "type": "explanation",
+        "question": "Explain er diagram with a simple example for beginners."
+    },
+    {
+        "id": "database_0063",
+        "topic": "normalization",
+        "type": "comparison",
+        "question": "Compare normalization with another similar concept in Database."
+    },
+    {
+        "id": "database_0064",
+        "topic": "keys",
+        "type": "practice",
+        "question": "Give a practical exercise about keys."
+    },
+    {
+        "id": "database_0065",
+        "topic": "constraints",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates constraints in Database."
+    },
+    {
+        "id": "database_0066",
+        "topic": "indexes",
+        "type": "definition",
+        "question": "What is the definition of indexes in Database?"
+    },
+    {
+        "id": "database_0067",
+        "topic": "transactions",
+        "type": "explanation",
+        "question": "Explain transactions with a simple example for beginners."
+    },
+    {
+        "id": "database_0068",
+        "topic": "views",
+        "type": "comparison",
+        "question": "Compare views with another similar concept in Database."
+    },
+    {
+        "id": "database_0069",
+        "topic": "stored procedures",
+        "type": "practice",
+        "question": "Give a practical exercise about stored procedures."
+    },
+    {
+        "id": "database_0070",
+        "topic": "backup",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates backup in Database."
+    },
+    {
+        "id": "database_0071",
+        "topic": "relational db",
+        "type": "definition",
+        "question": "What is the definition of relational db in Database?"
+    },
+    {
+        "id": "database_0072",
+        "topic": "er diagram",
+        "type": "explanation",
+        "question": "Explain er diagram with a simple example for beginners."
+    },
+    {
+        "id": "database_0073",
+        "topic": "normalization",
+        "type": "comparison",
+        "question": "Compare normalization with another similar concept in Database."
+    },
+    {
+        "id": "database_0074",
+        "topic": "keys",
+        "type": "practice",
+        "question": "Give a practical exercise about keys."
+    },
+    {
+        "id": "database_0075",
+        "topic": "constraints",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates constraints in Database."
+    },
+    {
+        "id": "database_0076",
+        "topic": "indexes",
+        "type": "definition",
+        "question": "What is the definition of indexes in Database?"
+    },
+    {
+        "id": "database_0077",
+        "topic": "transactions",
+        "type": "explanation",
+        "question": "Explain transactions with a simple example for beginners."
+    },
+    {
+        "id": "database_0078",
+        "topic": "views",
+        "type": "comparison",
+        "question": "Compare views with another similar concept in Database."
+    },
+    {
+        "id": "database_0079",
+        "topic": "stored procedures",
+        "type": "practice",
+        "question": "Give a practical exercise about stored procedures."
+    },
+    {
+        "id": "database_0080",
+        "topic": "backup",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates backup in Database."
+    },
+    {
+        "id": "database_0081",
+        "topic": "relational db",
+        "type": "definition",
+        "question": "What is the definition of relational db in Database?"
+    },
+    {
+        "id": "database_0082",
+        "topic": "er diagram",
+        "type": "explanation",
+        "question": "Explain er diagram with a simple example for beginners."
+    },
+    {
+        "id": "database_0083",
+        "topic": "normalization",
+        "type": "comparison",
+        "question": "Compare normalization with another similar concept in Database."
+    },
+    {
+        "id": "database_0084",
+        "topic": "keys",
+        "type": "practice",
+        "question": "Give a practical exercise about keys."
+    },
+    {
+        "id": "database_0085",
+        "topic": "constraints",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates constraints in Database."
+    },
+    {
+        "id": "database_0086",
+        "topic": "indexes",
+        "type": "definition",
+        "question": "What is the definition of indexes in Database?"
+    },
+    {
+        "id": "database_0087",
+        "topic": "transactions",
+        "type": "explanation",
+        "question": "Explain transactions with a simple example for beginners."
+    },
+    {
+        "id": "database_0088",
+        "topic": "views",
+        "type": "comparison",
+        "question": "Compare views with another similar concept in Database."
+    },
+    {
+        "id": "database_0089",
+        "topic": "stored procedures",
+        "type": "practice",
+        "question": "Give a practical exercise about stored procedures."
+    },
+    {
+        "id": "database_0090",
+        "topic": "backup",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates backup in Database."
+    }
+]

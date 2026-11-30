@@ -1,0 +1,30 @@
+{
+    "subject": "Poo",
+    "lessons": [
+        {
+            "lesson_id": 1,
+            "lesson_title": "Introduction to OOP",
+            "lesson_explanation": "Introduction to OOP is a core topic in Poo.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Introduction to OOP lets you write cleaner code.\n\nParagraph 3: Real-world example: Introduction to OOP is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Introduction to OOP."
+        },
+        {
+            "lesson_id": 2,
+            "lesson_title": "Classes and Objects",
+            "lesson_explanation": "Classes and Objects is a core topic in Poo.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Classes and Objects lets you write cleaner code.\n\nParagraph 3: Real-world example: Classes and Objects is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Classes and Objects."
+        },
+        {
+            "lesson_id": 3,
+            "lesson_title": "Inheritance",
+            "lesson_explanation": "Inheritance is a core topic in Poo.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Inheritance lets you write cleaner code.\n\nParagraph 3: Real-world example: Inheritance is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Inheritance."
+        },
+        {
+            "lesson_id": 4,
+            "lesson_title": "Polymorphism and Encapsulation",
+            "lesson_explanation": "Polymorphism and Encapsulation is a core topic in Poo.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Polymorphism and Encapsulation lets you write cleaner code.\n\nParagraph 3: Real-world example: Polymorphism and Encapsulation is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Polymorphism and Encapsulation."
+        },
+        {
+            "lesson_id": 5,
+            "lesson_title": "Abstraction and Interfaces",
+            "lesson_explanation": "Abstraction and Interfaces is a core topic in Poo.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Abstraction and Interfaces lets you write cleaner code.\n\nParagraph 3: Real-world example: Abstraction and Interfaces is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Abstraction and Interfaces."
+        }
+    ]
+}

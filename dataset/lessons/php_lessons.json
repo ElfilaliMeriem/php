@@ -1,0 +1,30 @@
+{
+    "subject": "Php",
+    "lessons": [
+        {
+            "lesson_id": 1,
+            "lesson_title": "Introduction to PHP",
+            "lesson_explanation": "Introduction to PHP is a core topic in Php.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Introduction to PHP lets you write cleaner code.\n\nParagraph 3: Real-world example: Introduction to PHP is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Introduction to PHP."
+        },
+        {
+            "lesson_id": 2,
+            "lesson_title": "Variables and Data Types",
+            "lesson_explanation": "Variables and Data Types is a core topic in Php.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Variables and Data Types lets you write cleaner code.\n\nParagraph 3: Real-world example: Variables and Data Types is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Variables and Data Types."
+        },
+        {
+            "lesson_id": 3,
+            "lesson_title": "Control Structures",
+            "lesson_explanation": "Control Structures is a core topic in Php.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Control Structures lets you write cleaner code.\n\nParagraph 3: Real-world example: Control Structures is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Control Structures."
+        },
+        {
+            "lesson_id": 4,
+            "lesson_title": "Functions",
+            "lesson_explanation": "Functions is a core topic in Php.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Functions lets you write cleaner code.\n\nParagraph 3: Real-world example: Functions is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Functions."
+        },
+        {
+            "lesson_id": 5,
+            "lesson_title": "Form Handling",
+            "lesson_explanation": "Form Handling is a core topic in Php.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Form Handling lets you write cleaner code.\n\nParagraph 3: Real-world example: Form Handling is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Form Handling."
+        }
+    ]
+}

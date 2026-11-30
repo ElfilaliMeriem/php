@@ -1,0 +1,722 @@
+[
+    {
+        "id": "python_0001",
+        "topic": "variables",
+        "type": "definition",
+        "question": "What is the definition of variables in Python?"
+    },
+    {
+        "id": "python_0002",
+        "topic": "data types",
+        "type": "explanation",
+        "question": "Explain data types with a simple example for beginners."
+    },
+    {
+        "id": "python_0003",
+        "topic": "if else",
+        "type": "comparison",
+        "question": "Compare if else with another similar concept in Python."
+    },
+    {
+        "id": "python_0004",
+        "topic": "loops",
+        "type": "practice",
+        "question": "Give a practical exercise about loops."
+    },
+    {
+        "id": "python_0005",
+        "topic": "functions",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates functions in Python."
+    },
+    {
+        "id": "python_0006",
+        "topic": "lists",
+        "type": "definition",
+        "question": "What is the definition of lists in Python?"
+    },
+    {
+        "id": "python_0007",
+        "topic": "dictionaries",
+        "type": "explanation",
+        "question": "Explain dictionaries with a simple example for beginners."
+    },
+    {
+        "id": "python_0008",
+        "topic": "classes",
+        "type": "comparison",
+        "question": "Compare classes with another similar concept in Python."
+    },
+    {
+        "id": "python_0009",
+        "topic": "modules",
+        "type": "practice",
+        "question": "Give a practical exercise about modules."
+    },
+    {
+        "id": "python_0010",
+        "topic": "file handling",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates file handling in Python."
+    },
+    {
+        "id": "python_0011",
+        "topic": "exceptions",
+        "type": "definition",
+        "question": "What is the definition of exceptions in Python?"
+    },
+    {
+        "id": "python_0012",
+        "topic": "libraries",
+        "type": "explanation",
+        "question": "Explain libraries with a simple example for beginners."
+    },
+    {
+        "id": "python_0013",
+        "topic": "variables",
+        "type": "comparison",
+        "question": "Compare variables with another similar concept in Python."
+    },
+    {
+        "id": "python_0014",
+        "topic": "data types",
+        "type": "practice",
+        "question": "Give a practical exercise about data types."
+    },
+    {
+        "id": "python_0015",
+        "topic": "if else",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates if else in Python."
+    },
+    {
+        "id": "python_0016",
+        "topic": "loops",
+        "type": "definition",
+        "question": "What is the definition of loops in Python?"
+    },
+    {
+        "id": "python_0017",
+        "topic": "functions",
+        "type": "explanation",
+        "question": "Explain functions with a simple example for beginners."
+    },
+    {
+        "id": "python_0018",
+        "topic": "lists",
+        "type": "comparison",
+        "question": "Compare lists with another similar concept in Python."
+    },
+    {
+        "id": "python_0019",
+        "topic": "dictionaries",
+        "type": "practice",
+        "question": "Give a practical exercise about dictionaries."
+    },
+    {
+        "id": "python_0020",
+        "topic": "classes",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates classes in Python."
+    },
+    {
+        "id": "python_0021",
+        "topic": "modules",
+        "type": "definition",
+        "question": "What is the definition of modules in Python?"
+    },
+    {
+        "id": "python_0022",
+        "topic": "file handling",
+        "type": "explanation",
+        "question": "Explain file handling with a simple example for beginners."
+    },
+    {
+        "id": "python_0023",
+        "topic": "exceptions",
+        "type": "comparison",
+        "question": "Compare exceptions with another similar concept in Python."
+    },
+    {
+        "id": "python_0024",
+        "topic": "libraries",
+        "type": "practice",
+        "question": "Give a practical exercise about libraries."
+    },
+    {
+        "id": "python_0025",
+        "topic": "variables",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates variables in Python."
+    },
+    {
+        "id": "python_0026",
+        "topic": "data types",
+        "type": "definition",
+        "question": "What is the definition of data types in Python?"
+    },
+    {
+        "id": "python_0027",
+        "topic": "if else",
+        "type": "explanation",
+        "question": "Explain if else with a simple example for beginners."
+    },
+    {
+        "id": "python_0028",
+        "topic": "loops",
+        "type": "comparison",
+        "question": "Compare loops with another similar concept in Python."
+    },
+    {
+        "id": "python_0029",
+        "topic": "functions",
+        "type": "practice",
+        "question": "Give a practical exercise about functions."
+    },
+    {
+        "id": "python_0030",
+        "topic": "lists",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates lists in Python."
+    },
+    {
+        "id": "python_0031",
+        "topic": "dictionaries",
+        "type": "definition",
+        "question": "What is the definition of dictionaries in Python?"
+    },
+    {
+        "id": "python_0032",
+        "topic": "classes",
+        "type": "explanation",
+        "question": "Explain classes with a simple example for beginners."
+    },
+    {
+        "id": "python_0033",
+        "topic": "modules",
+        "type": "comparison",
+        "question": "Compare modules with another similar concept in Python."
+    },
+    {
+        "id": "python_0034",
+        "topic": "file handling",
+        "type": "practice",
+        "question": "Give a practical exercise about file handling."
+    },
+    {
+        "id": "python_0035",
+        "topic": "exceptions",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates exceptions in Python."
+    },
+    {
+        "id": "python_0036",
+        "topic": "libraries",
+        "type": "definition",
+        "question": "What is the definition of libraries in Python?"
+    },
+    {
+        "id": "python_0037",
+        "topic": "variables",
+        "type": "explanation",
+        "question": "Explain variables with a simple example for beginners."
+    },
+    {
+        "id": "python_0038",
+        "topic": "data types",
+        "type": "comparison",
+        "question": "Compare data types with another similar concept in Python."
+    },
+    {
+        "id": "python_0039",
+        "topic": "if else",
+        "type": "practice",
+        "question": "Give a practical exercise about if else."
+    },
+    {
+        "id": "python_0040",
+        "topic": "loops",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates loops in Python."
+    },
+    {
+        "id": "python_0041",
+        "topic": "functions",
+        "type": "definition",
+        "question": "What is the definition of functions in Python?"
+    },
+    {
+        "id": "python_0042",
+        "topic": "lists",
+        "type": "explanation",
+        "question": "Explain lists with a simple example for beginners."
+    },
+    {
+        "id": "python_0043",
+        "topic": "dictionaries",
+        "type": "comparison",
+        "question": "Compare dictionaries with another similar concept in Python."
+    },
+    {
+        "id": "python_0044",
+        "topic": "classes",
+        "type": "practice",
+        "question": "Give a practical exercise about classes."
+    },
+    {
+        "id": "python_0045",
+        "topic": "modules",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates modules in Python."
+    },
+    {
+        "id": "python_0046",
+        "topic": "file handling",
+        "type": "definition",
+        "question": "What is the definition of file handling in Python?"
+    },
+    {
+        "id": "python_0047",
+        "topic": "exceptions",
+        "type": "explanation",
+        "question": "Explain exceptions with a simple example for beginners."
+    },
+    {
+        "id": "python_0048",
+        "topic": "libraries",
+        "type": "comparison",
+        "question": "Compare libraries with another similar concept in Python."
+    },
+    {
+        "id": "python_0049",
+        "topic": "variables",
+        "type": "practice",
+        "question": "Give a practical exercise about variables."
+    },
+    {
+        "id": "python_0050",
+        "topic": "data types",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates data types in Python."
+    },
+    {
+        "id": "python_0051",
+        "topic": "if else",
+        "type": "definition",
+        "question": "What is the definition of if else in Python?"
+    },
+    {
+        "id": "python_0052",
+        "topic": "loops",
+        "type": "explanation",
+        "question": "Explain loops with a simple example for beginners."
+    },
+    {
+        "id": "python_0053",
+        "topic": "functions",
+        "type": "comparison",
+        "question": "Compare functions with another similar concept in Python."
+    },
+    {
+        "id": "python_0054",
+        "topic": "lists",
+        "type": "practice",
+        "question": "Give a practical exercise about lists."
+    },
+    {
+        "id": "python_0055",
+        "topic": "dictionaries",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates dictionaries in Python."
+    },
+    {
+        "id": "python_0056",
+        "topic": "classes",
+        "type": "definition",
+        "question": "What is the definition of classes in Python?"
+    },
+    {
+        "id": "python_0057",
+        "topic": "modules",
+        "type": "explanation",
+        "question": "Explain modules with a simple example for beginners."
+    },
+    {
+        "id": "python_0058",
+        "topic": "file handling",
+        "type": "comparison",
+        "question": "Compare file handling with another similar concept in Python."
+    },
+    {
+        "id": "python_0059",
+        "topic": "exceptions",
+        "type": "practice",
+        "question": "Give a practical exercise about exceptions."
+    },
+    {
+        "id": "python_0060",
+        "topic": "libraries",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates libraries in Python."
+    },
+    {
+        "id": "python_0061",
+        "topic": "variables",
+        "type": "definition",
+        "question": "What is the definition of variables in Python?"
+    },
+    {
+        "id": "python_0062",
+        "topic": "data types",
+        "type": "explanation",
+        "question": "Explain data types with a simple example for beginners."
+    },
+    {
+        "id": "python_0063",
+        "topic": "if else",
+        "type": "comparison",
+        "question": "Compare if else with another similar concept in Python."
+    },
+    {
+        "id": "python_0064",
+        "topic": "loops",
+        "type": "practice",
+        "question": "Give a practical exercise about loops."
+    },
+    {
+        "id": "python_0065",
+        "topic": "functions",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates functions in Python."
+    },
+    {
+        "id": "python_0066",
+        "topic": "lists",
+        "type": "definition",
+        "question": "What is the definition of lists in Python?"
+    },
+    {
+        "id": "python_0067",
+        "topic": "dictionaries",
+        "type": "explanation",
+        "question": "Explain dictionaries with a simple example for beginners."
+    },
+    {
+        "id": "python_0068",
+        "topic": "classes",
+        "type": "comparison",
+        "question": "Compare classes with another similar concept in Python."
+    },
+    {
+        "id": "python_0069",
+        "topic": "modules",
+        "type": "practice",
+        "question": "Give a practical exercise about modules."
+    },
+    {
+        "id": "python_0070",
+        "topic": "file handling",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates file handling in Python."
+    },
+    {
+        "id": "python_0071",
+        "topic": "exceptions",
+        "type": "definition",
+        "question": "What is the definition of exceptions in Python?"
+    },
+    {
+        "id": "python_0072",
+        "topic": "libraries",
+        "type": "explanation",
+        "question": "Explain libraries with a simple example for beginners."
+    },
+    {
+        "id": "python_0073",
+        "topic": "variables",
+        "type": "comparison",
+        "question": "Compare variables with another similar concept in Python."
+    },
+    {
+        "id": "python_0074",
+        "topic": "data types",
+        "type": "practice",
+        "question": "Give a practical exercise about data types."
+    },
+    {
+        "id": "python_0075",
+        "topic": "if else",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates if else in Python."
+    },
+    {
+        "id": "python_0076",
+        "topic": "loops",
+        "type": "definition",
+        "question": "What is the definition of loops in Python?"
+    },
+    {
+        "id": "python_0077",
+        "topic": "functions",
+        "type": "explanation",
+        "question": "Explain functions with a simple example for beginners."
+    },
+    {
+        "id": "python_0078",
+        "topic": "lists",
+        "type": "comparison",
+        "question": "Compare lists with another similar concept in Python."
+    },
+    {
+        "id": "python_0079",
+        "topic": "dictionaries",
+        "type": "practice",
+        "question": "Give a practical exercise about dictionaries."
+    },
+    {
+        "id": "python_0080",
+        "topic": "classes",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates classes in Python."
+    },
+    {
+        "id": "python_0081",
+        "topic": "modules",
+        "type": "definition",
+        "question": "What is the definition of modules in Python?"
+    },
+    {
+        "id": "python_0082",
+        "topic": "file handling",
+        "type": "explanation",
+        "question": "Explain file handling with a simple example for beginners."
+    },
+    {
+        "id": "python_0083",
+        "topic": "exceptions",
+        "type": "comparison",
+        "question": "Compare exceptions with another similar concept in Python."
+    },
+    {
+        "id": "python_0084",
+        "topic": "libraries",
+        "type": "practice",
+        "question": "Give a practical exercise about libraries."
+    },
+    {
+        "id": "python_0085",
+        "topic": "variables",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates variables in Python."
+    },
+    {
+        "id": "python_0086",
+        "topic": "data types",
+        "type": "definition",
+        "question": "What is the definition of data types in Python?"
+    },
+    {
+        "id": "python_0087",
+        "topic": "if else",
+        "type": "explanation",
+        "question": "Explain if else with a simple example for beginners."
+    },
+    {
+        "id": "python_0088",
+        "topic": "loops",
+        "type": "comparison",
+        "question": "Compare loops with another similar concept in Python."
+    },
+    {
+        "id": "python_0089",
+        "topic": "functions",
+        "type": "practice",
+        "question": "Give a practical exercise about functions."
+    },
+    {
+        "id": "python_0090",
+        "topic": "lists",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates lists in Python."
+    },
+    {
+        "id": "python_0091",
+        "topic": "dictionaries",
+        "type": "definition",
+        "question": "What is the definition of dictionaries in Python?"
+    },
+    {
+        "id": "python_0092",
+        "topic": "classes",
+        "type": "explanation",
+        "question": "Explain classes with a simple example for beginners."
+    },
+    {
+        "id": "python_0093",
+        "topic": "modules",
+        "type": "comparison",
+        "question": "Compare modules with another similar concept in Python."
+    },
+    {
+        "id": "python_0094",
+        "topic": "file handling",
+        "type": "practice",
+        "question": "Give a practical exercise about file handling."
+    },
+    {
+        "id": "python_0095",
+        "topic": "exceptions",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates exceptions in Python."
+    },
+    {
+        "id": "python_0096",
+        "topic": "libraries",
+        "type": "definition",
+        "question": "What is the definition of libraries in Python?"
+    },
+    {
+        "id": "python_0097",
+        "topic": "variables",
+        "type": "explanation",
+        "question": "Explain variables with a simple example for beginners."
+    },
+    {
+        "id": "python_0098",
+        "topic": "data types",
+        "type": "comparison",
+        "question": "Compare data types with another similar concept in Python."
+    },
+    {
+        "id": "python_0099",
+        "topic": "if else",
+        "type": "practice",
+        "question": "Give a practical exercise about if else."
+    },
+    {
+        "id": "python_0100",
+        "topic": "loops",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates loops in Python."
+    },
+    {
+        "id": "python_0101",
+        "topic": "functions",
+        "type": "definition",
+        "question": "What is the definition of functions in Python?"
+    },
+    {
+        "id": "python_0102",
+        "topic": "lists",
+        "type": "explanation",
+        "question": "Explain lists with a simple example for beginners."
+    },
+    {
+        "id": "python_0103",
+        "topic": "dictionaries",
+        "type": "comparison",
+        "question": "Compare dictionaries with another similar concept in Python."
+    },
+    {
+        "id": "python_0104",
+        "topic": "classes",
+        "type": "practice",
+        "question": "Give a practical exercise about classes."
+    },
+    {
+        "id": "python_0105",
+        "topic": "modules",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates modules in Python."
+    },
+    {
+        "id": "python_0106",
+        "topic": "file handling",
+        "type": "definition",
+        "question": "What is the definition of file handling in Python?"
+    },
+    {
+        "id": "python_0107",
+        "topic": "exceptions",
+        "type": "explanation",
+        "question": "Explain exceptions with a simple example for beginners."
+    },
+    {
+        "id": "python_0108",
+        "topic": "libraries",
+        "type": "comparison",
+        "question": "Compare libraries with another similar concept in Python."
+    },
+    {
+        "id": "python_0109",
+        "topic": "variables",
+        "type": "practice",
+        "question": "Give a practical exercise about variables."
+    },
+    {
+        "id": "python_0110",
+        "topic": "data types",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates data types in Python."
+    },
+    {
+        "id": "python_0111",
+        "topic": "if else",
+        "type": "definition",
+        "question": "What is the definition of if else in Python?"
+    },
+    {
+        "id": "python_0112",
+        "topic": "loops",
+        "type": "explanation",
+        "question": "Explain loops with a simple example for beginners."
+    },
+    {
+        "id": "python_0113",
+        "topic": "functions",
+        "type": "comparison",
+        "question": "Compare functions with another similar concept in Python."
+    },
+    {
+        "id": "python_0114",
+        "topic": "lists",
+        "type": "practice",
+        "question": "Give a practical exercise about lists."
+    },
+    {
+        "id": "python_0115",
+        "topic": "dictionaries",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates dictionaries in Python."
+    },
+    {
+        "id": "python_0116",
+        "topic": "classes",
+        "type": "definition",
+        "question": "What is the definition of classes in Python?"
+    },
+    {
+        "id": "python_0117",
+        "topic": "modules",
+        "type": "explanation",
+        "question": "Explain modules with a simple example for beginners."
+    },
+    {
+        "id": "python_0118",
+        "topic": "file handling",
+        "type": "comparison",
+        "question": "Compare file handling with another similar concept in Python."
+    },
+    {
+        "id": "python_0119",
+        "topic": "exceptions",
+        "type": "practice",
+        "question": "Give a practical exercise about exceptions."
+    },
+    {
+        "id": "python_0120",
+        "topic": "libraries",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates libraries in Python."
+    }
+]

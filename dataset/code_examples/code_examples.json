@@ -1,0 +1,50 @@
+[
+    {
+        "topic": "Python Hello World",
+        "description": "Basic Python program",
+        "code": "print('Hello, World!')",
+        "language": "python"
+    },
+    {
+        "topic": "Python Function",
+        "description": "Simple function with parameters",
+        "code": "def add(a, b):\n    return a + b\nprint(add(5, 3))",
+        "language": "python"
+    },
+    {
+        "topic": "HTML Basic Page",
+        "description": "Complete minimal HTML document",
+        "code": "<!DOCTYPE html>\n<html>\n<head><title>Test</title></head>\n<body><h1>Hello</h1></body>\n</html>",
+        "language": "html"
+    },
+    {
+        "topic": "CSS Flexbox",
+        "description": "Center content with Flexbox",
+        "code": ".container {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}",
+        "language": "css"
+    },
+    {
+        "topic": "JavaScript DOM",
+        "description": "Change text on button click",
+        "code": "document.getElementById('btn').addEventListener('click', () => {\n  document.getElementById('text').innerText = 'Clicked!';\n});",
+        "language": "javascript"
+    },
+    {
+        "topic": "PHP Hello World",
+        "description": "PHP script output",
+        "code": "<?php\necho 'Hello from PHP!';\n?>",
+        "language": "php"
+    },
+    {
+        "topic": "SQL SELECT",
+        "description": "Basic query with WHERE",
+        "code": "SELECT * FROM students WHERE age > 18;",
+        "language": "sql"
+    },
+    {
+        "topic": "Python List Comprehension",
+        "description": "Create list of squares",
+        "code": "squares = [x**2 for x in range(10)]\nprint(squares)",
+        "language": "python"
+    }
+]

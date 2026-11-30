@@ -1,0 +1,23 @@
+[
+    {
+        "id": "multi_001",
+        "en": "What is SQL?",
+        "fr": "Qu'est-ce que SQL ?",
+        "ar": "ما هو SQL؟",
+        "darija": "شنو هو SQL؟"
+    },
+    {
+        "id": "multi_002",
+        "en": "Explain what a variable is.",
+        "fr": "Expliquez ce qu'est une variable.",
+        "ar": "اشرح ما هي المتغير.",
+        "darija": "شرح شنو هو المتغير."
+    },
+    {
+        "id": "multi_003",
+        "en": "How do you create a function in Python?",
+        "fr": "Comment créez-vous une fonction en Python ?",
+        "ar": "كيف تنشئ دالة في بايثون؟",
+        "darija": "كيفاش تنشئ فونكسيون ف بايثون؟"
+    }
+]

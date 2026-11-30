@@ -1,0 +1,30 @@
+{
+    "subject": "Html",
+    "lessons": [
+        {
+            "lesson_id": 1,
+            "lesson_title": "Introduction to HTML",
+            "lesson_explanation": "Introduction to HTML is a core topic in Html.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Introduction to HTML lets you write cleaner code.\n\nParagraph 3: Real-world example: Introduction to HTML is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Introduction to HTML."
+        },
+        {
+            "lesson_id": 2,
+            "lesson_title": "Basic Tags and Structure",
+            "lesson_explanation": "Basic Tags and Structure is a core topic in Html.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Basic Tags and Structure lets you write cleaner code.\n\nParagraph 3: Real-world example: Basic Tags and Structure is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Basic Tags and Structure."
+        },
+        {
+            "lesson_id": 3,
+            "lesson_title": "Lists and Tables",
+            "lesson_explanation": "Lists and Tables is a core topic in Html.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Lists and Tables lets you write cleaner code.\n\nParagraph 3: Real-world example: Lists and Tables is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Lists and Tables."
+        },
+        {
+            "lesson_id": 4,
+            "lesson_title": "Forms and Inputs",
+            "lesson_explanation": "Forms and Inputs is a core topic in Html.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Forms and Inputs lets you write cleaner code.\n\nParagraph 3: Real-world example: Forms and Inputs is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Forms and Inputs."
+        },
+        {
+            "lesson_id": 5,
+            "lesson_title": "Semantic HTML5",
+            "lesson_explanation": "Semantic HTML5 is a core topic in Html.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Semantic HTML5 lets you write cleaner code.\n\nParagraph 3: Real-world example: Semantic HTML5 is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Semantic HTML5."
+        }
+    ]
+}

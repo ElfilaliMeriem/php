@@ -1,0 +1,30 @@
+{
+    "subject": "Sql",
+    "lessons": [
+        {
+            "lesson_id": 1,
+            "lesson_title": "Introduction to SQL",
+            "lesson_explanation": "Introduction to SQL is a core topic in Sql.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Introduction to SQL lets you write cleaner code.\n\nParagraph 3: Real-world example: Introduction to SQL is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Introduction to SQL."
+        },
+        {
+            "lesson_id": 2,
+            "lesson_title": "SELECT Statement",
+            "lesson_explanation": "SELECT Statement is a core topic in Sql.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding SELECT Statement lets you write cleaner code.\n\nParagraph 3: Real-world example: SELECT Statement is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of SELECT Statement."
+        },
+        {
+            "lesson_id": 3,
+            "lesson_title": "WHERE and Operators",
+            "lesson_explanation": "WHERE and Operators is a core topic in Sql.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding WHERE and Operators lets you write cleaner code.\n\nParagraph 3: Real-world example: WHERE and Operators is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of WHERE and Operators."
+        },
+        {
+            "lesson_id": 4,
+            "lesson_title": "Joins",
+            "lesson_explanation": "Joins is a core topic in Sql.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Joins lets you write cleaner code.\n\nParagraph 3: Real-world example: Joins is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Joins."
+        },
+        {
+            "lesson_id": 5,
+            "lesson_title": "Aggregates and GROUP BY",
+            "lesson_explanation": "Aggregates and GROUP BY is a core topic in Sql.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Aggregates and GROUP BY lets you write cleaner code.\n\nParagraph 3: Real-world example: Aggregates and GROUP BY is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Aggregates and GROUP BY."
+        }
+    ]
+}

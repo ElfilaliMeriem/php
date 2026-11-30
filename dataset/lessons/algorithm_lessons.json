@@ -1,0 +1,30 @@
+{
+    "subject": "Algorithm",
+    "lessons": [
+        {
+            "lesson_id": 1,
+            "lesson_title": "What is an Algorithm?",
+            "lesson_explanation": "An algorithm is a precise step-by-step procedure to solve a specific problem.\n\nIt must be finite, definite, and effective. Think of it as a cooking recipe: clear instructions that anyone can follow.\n\nAlgorithms are the heart of computer science. Without them, programs could not run.\n\nKey characteristics: input, output, definiteness, effectiveness, and finiteness.\n\nExample: Algorithm to add two numbers – step 1: read A, step 2: read B, step 3: C = A + B, step 4: display C.\n\nMastering algorithms helps you think like a programmer."
+        },
+        {
+            "lesson_id": 2,
+            "lesson_title": "Variables and Data Types",
+            "lesson_explanation": "Variables and Data Types is a core topic in Algorithm.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Variables and Data Types lets you write cleaner code.\n\nParagraph 3: Real-world example: Variables and Data Types is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Variables and Data Types."
+        },
+        {
+            "lesson_id": 3,
+            "lesson_title": "Control Structures (If-Else)",
+            "lesson_explanation": "Control Structures (If-Else) is a core topic in Algorithm.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Control Structures (If-Else) lets you write cleaner code.\n\nParagraph 3: Real-world example: Control Structures (If-Else) is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Control Structures (If-Else)."
+        },
+        {
+            "lesson_id": 4,
+            "lesson_title": "Loops and Iteration",
+            "lesson_explanation": "Loops and Iteration is a core topic in Algorithm.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Loops and Iteration lets you write cleaner code.\n\nParagraph 3: Real-world example: Loops and Iteration is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Loops and Iteration."
+        },
+        {
+            "lesson_id": 5,
+            "lesson_title": "Functions and Modularity",
+            "lesson_explanation": "Functions and Modularity is a core topic in Algorithm.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Functions and Modularity lets you write cleaner code.\n\nParagraph 3: Real-world example: Functions and Modularity is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Functions and Modularity."
+        }
+    ]
+}

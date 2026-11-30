@@ -1,0 +1,542 @@
+[
+    {
+        "id": "algorithm_0001",
+        "topic": "algorithm",
+        "type": "definition",
+        "question": "What is the definition of algorithm in Algorithm?"
+    },
+    {
+        "id": "algorithm_0002",
+        "topic": "big o notation",
+        "type": "explanation",
+        "question": "Explain big o notation with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0003",
+        "topic": "bubble sort",
+        "type": "comparison",
+        "question": "Compare bubble sort with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0004",
+        "topic": "binary search",
+        "type": "practice",
+        "question": "Give a practical exercise about binary search."
+    },
+    {
+        "id": "algorithm_0005",
+        "topic": "recursion",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates recursion in Algorithm."
+    },
+    {
+        "id": "algorithm_0006",
+        "topic": "stack",
+        "type": "definition",
+        "question": "What is the definition of stack in Algorithm?"
+    },
+    {
+        "id": "algorithm_0007",
+        "topic": "queue",
+        "type": "explanation",
+        "question": "Explain queue with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0008",
+        "topic": "tree",
+        "type": "comparison",
+        "question": "Compare tree with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0009",
+        "topic": "graph",
+        "type": "practice",
+        "question": "Give a practical exercise about graph."
+    },
+    {
+        "id": "algorithm_0010",
+        "topic": "dynamic programming",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates dynamic programming in Algorithm."
+    },
+    {
+        "id": "algorithm_0011",
+        "topic": "algorithm",
+        "type": "definition",
+        "question": "What is the definition of algorithm in Algorithm?"
+    },
+    {
+        "id": "algorithm_0012",
+        "topic": "big o notation",
+        "type": "explanation",
+        "question": "Explain big o notation with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0013",
+        "topic": "bubble sort",
+        "type": "comparison",
+        "question": "Compare bubble sort with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0014",
+        "topic": "binary search",
+        "type": "practice",
+        "question": "Give a practical exercise about binary search."
+    },
+    {
+        "id": "algorithm_0015",
+        "topic": "recursion",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates recursion in Algorithm."
+    },
+    {
+        "id": "algorithm_0016",
+        "topic": "stack",
+        "type": "definition",
+        "question": "What is the definition of stack in Algorithm?"
+    },
+    {
+        "id": "algorithm_0017",
+        "topic": "queue",
+        "type": "explanation",
+        "question": "Explain queue with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0018",
+        "topic": "tree",
+        "type": "comparison",
+        "question": "Compare tree with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0019",
+        "topic": "graph",
+        "type": "practice",
+        "question": "Give a practical exercise about graph."
+    },
+    {
+        "id": "algorithm_0020",
+        "topic": "dynamic programming",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates dynamic programming in Algorithm."
+    },
+    {
+        "id": "algorithm_0021",
+        "topic": "algorithm",
+        "type": "definition",
+        "question": "What is the definition of algorithm in Algorithm?"
+    },
+    {
+        "id": "algorithm_0022",
+        "topic": "big o notation",
+        "type": "explanation",
+        "question": "Explain big o notation with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0023",
+        "topic": "bubble sort",
+        "type": "comparison",
+        "question": "Compare bubble sort with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0024",
+        "topic": "binary search",
+        "type": "practice",
+        "question": "Give a practical exercise about binary search."
+    },
+    {
+        "id": "algorithm_0025",
+        "topic": "recursion",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates recursion in Algorithm."
+    },
+    {
+        "id": "algorithm_0026",
+        "topic": "stack",
+        "type": "definition",
+        "question": "What is the definition of stack in Algorithm?"
+    },
+    {
+        "id": "algorithm_0027",
+        "topic": "queue",
+        "type": "explanation",
+        "question": "Explain queue with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0028",
+        "topic": "tree",
+        "type": "comparison",
+        "question": "Compare tree with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0029",
+        "topic": "graph",
+        "type": "practice",
+        "question": "Give a practical exercise about graph."
+    },
+    {
+        "id": "algorithm_0030",
+        "topic": "dynamic programming",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates dynamic programming in Algorithm."
+    },
+    {
+        "id": "algorithm_0031",
+        "topic": "algorithm",
+        "type": "definition",
+        "question": "What is the definition of algorithm in Algorithm?"
+    },
+    {
+        "id": "algorithm_0032",
+        "topic": "big o notation",
+        "type": "explanation",
+        "question": "Explain big o notation with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0033",
+        "topic": "bubble sort",
+        "type": "comparison",
+        "question": "Compare bubble sort with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0034",
+        "topic": "binary search",
+        "type": "practice",
+        "question": "Give a practical exercise about binary search."
+    },
+    {
+        "id": "algorithm_0035",
+        "topic": "recursion",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates recursion in Algorithm."
+    },
+    {
+        "id": "algorithm_0036",
+        "topic": "stack",
+        "type": "definition",
+        "question": "What is the definition of stack in Algorithm?"
+    },
+    {
+        "id": "algorithm_0037",
+        "topic": "queue",
+        "type": "explanation",
+        "question": "Explain queue with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0038",
+        "topic": "tree",
+        "type": "comparison",
+        "question": "Compare tree with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0039",
+        "topic": "graph",
+        "type": "practice",
+        "question": "Give a practical exercise about graph."
+    },
+    {
+        "id": "algorithm_0040",
+        "topic": "dynamic programming",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates dynamic programming in Algorithm."
+    },
+    {
+        "id": "algorithm_0041",
+        "topic": "algorithm",
+        "type": "definition",
+        "question": "What is the definition of algorithm in Algorithm?"
+    },
+    {
+        "id": "algorithm_0042",
+        "topic": "big o notation",
+        "type": "explanation",
+        "question": "Explain big o notation with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0043",
+        "topic": "bubble sort",
+        "type": "comparison",
+        "question": "Compare bubble sort with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0044",
+        "topic": "binary search",
+        "type": "practice",
+        "question": "Give a practical exercise about binary search."
+    },
+    {
+        "id": "algorithm_0045",
+        "topic": "recursion",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates recursion in Algorithm."
+    },
+    {
+        "id": "algorithm_0046",
+        "topic": "stack",
+        "type": "definition",
+        "question": "What is the definition of stack in Algorithm?"
+    },
+    {
+        "id": "algorithm_0047",
+        "topic": "queue",
+        "type": "explanation",
+        "question": "Explain queue with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0048",
+        "topic": "tree",
+        "type": "comparison",
+        "question": "Compare tree with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0049",
+        "topic": "graph",
+        "type": "practice",
+        "question": "Give a practical exercise about graph."
+    },
+    {
+        "id": "algorithm_0050",
+        "topic": "dynamic programming",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates dynamic programming in Algorithm."
+    },
+    {
+        "id": "algorithm_0051",
+        "topic": "algorithm",
+        "type": "definition",
+        "question": "What is the definition of algorithm in Algorithm?"
+    },
+    {
+        "id": "algorithm_0052",
+        "topic": "big o notation",
+        "type": "explanation",
+        "question": "Explain big o notation with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0053",
+        "topic": "bubble sort",
+        "type": "comparison",
+        "question": "Compare bubble sort with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0054",
+        "topic": "binary search",
+        "type": "practice",
+        "question": "Give a practical exercise about binary search."
+    },
+    {
+        "id": "algorithm_0055",
+        "topic": "recursion",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates recursion in Algorithm."
+    },
+    {
+        "id": "algorithm_0056",
+        "topic": "stack",
+        "type": "definition",
+        "question": "What is the definition of stack in Algorithm?"
+    },
+    {
+        "id": "algorithm_0057",
+        "topic": "queue",
+        "type": "explanation",
+        "question": "Explain queue with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0058",
+        "topic": "tree",
+        "type": "comparison",
+        "question": "Compare tree with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0059",
+        "topic": "graph",
+        "type": "practice",
+        "question": "Give a practical exercise about graph."
+    },
+    {
+        "id": "algorithm_0060",
+        "topic": "dynamic programming",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates dynamic programming in Algorithm."
+    },
+    {
+        "id": "algorithm_0061",
+        "topic": "algorithm",
+        "type": "definition",
+        "question": "What is the definition of algorithm in Algorithm?"
+    },
+    {
+        "id": "algorithm_0062",
+        "topic": "big o notation",
+        "type": "explanation",
+        "question": "Explain big o notation with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0063",
+        "topic": "bubble sort",
+        "type": "comparison",
+        "question": "Compare bubble sort with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0064",
+        "topic": "binary search",
+        "type": "practice",
+        "question": "Give a practical exercise about binary search."
+    },
+    {
+        "id": "algorithm_0065",
+        "topic": "recursion",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates recursion in Algorithm."
+    },
+    {
+        "id": "algorithm_0066",
+        "topic": "stack",
+        "type": "definition",
+        "question": "What is the definition of stack in Algorithm?"
+    },
+    {
+        "id": "algorithm_0067",
+        "topic": "queue",
+        "type": "explanation",
+        "question": "Explain queue with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0068",
+        "topic": "tree",
+        "type": "comparison",
+        "question": "Compare tree with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0069",
+        "topic": "graph",
+        "type": "practice",
+        "question": "Give a practical exercise about graph."
+    },
+    {
+        "id": "algorithm_0070",
+        "topic": "dynamic programming",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates dynamic programming in Algorithm."
+    },
+    {
+        "id": "algorithm_0071",
+        "topic": "algorithm",
+        "type": "definition",
+        "question": "What is the definition of algorithm in Algorithm?"
+    },
+    {
+        "id": "algorithm_0072",
+        "topic": "big o notation",
+        "type": "explanation",
+        "question": "Explain big o notation with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0073",
+        "topic": "bubble sort",
+        "type": "comparison",
+        "question": "Compare bubble sort with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0074",
+        "topic": "binary search",
+        "type": "practice",
+        "question": "Give a practical exercise about binary search."
+    },
+    {
+        "id": "algorithm_0075",
+        "topic": "recursion",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates recursion in Algorithm."
+    },
+    {
+        "id": "algorithm_0076",
+        "topic": "stack",
+        "type": "definition",
+        "question": "What is the definition of stack in Algorithm?"
+    },
+    {
+        "id": "algorithm_0077",
+        "topic": "queue",
+        "type": "explanation",
+        "question": "Explain queue with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0078",
+        "topic": "tree",
+        "type": "comparison",
+        "question": "Compare tree with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0079",
+        "topic": "graph",
+        "type": "practice",
+        "question": "Give a practical exercise about graph."
+    },
+    {
+        "id": "algorithm_0080",
+        "topic": "dynamic programming",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates dynamic programming in Algorithm."
+    },
+    {
+        "id": "algorithm_0081",
+        "topic": "algorithm",
+        "type": "definition",
+        "question": "What is the definition of algorithm in Algorithm?"
+    },
+    {
+        "id": "algorithm_0082",
+        "topic": "big o notation",
+        "type": "explanation",
+        "question": "Explain big o notation with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0083",
+        "topic": "bubble sort",
+        "type": "comparison",
+        "question": "Compare bubble sort with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0084",
+        "topic": "binary search",
+        "type": "practice",
+        "question": "Give a practical exercise about binary search."
+    },
+    {
+        "id": "algorithm_0085",
+        "topic": "recursion",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates recursion in Algorithm."
+    },
+    {
+        "id": "algorithm_0086",
+        "topic": "stack",
+        "type": "definition",
+        "question": "What is the definition of stack in Algorithm?"
+    },
+    {
+        "id": "algorithm_0087",
+        "topic": "queue",
+        "type": "explanation",
+        "question": "Explain queue with a simple example for beginners."
+    },
+    {
+        "id": "algorithm_0088",
+        "topic": "tree",
+        "type": "comparison",
+        "question": "Compare tree with another similar concept in Algorithm."
+    },
+    {
+        "id": "algorithm_0089",
+        "topic": "graph",
+        "type": "practice",
+        "question": "Give a practical exercise about graph."
+    },
+    {
+        "id": "algorithm_0090",
+        "topic": "dynamic programming",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates dynamic programming in Algorithm."
+    }
+]

@@ -1,0 +1,482 @@
+[
+    {
+        "id": "poo_0001",
+        "topic": "class",
+        "type": "definition",
+        "question": "What is the definition of class in Poo?"
+    },
+    {
+        "id": "poo_0002",
+        "topic": "object",
+        "type": "explanation",
+        "question": "Explain object with a simple example for beginners."
+    },
+    {
+        "id": "poo_0003",
+        "topic": "inheritance",
+        "type": "comparison",
+        "question": "Compare inheritance with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0004",
+        "topic": "polymorphism",
+        "type": "practice",
+        "question": "Give a practical exercise about polymorphism."
+    },
+    {
+        "id": "poo_0005",
+        "topic": "encapsulation",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates encapsulation in Poo."
+    },
+    {
+        "id": "poo_0006",
+        "topic": "abstraction",
+        "type": "definition",
+        "question": "What is the definition of abstraction in Poo?"
+    },
+    {
+        "id": "poo_0007",
+        "topic": "constructor",
+        "type": "explanation",
+        "question": "Explain constructor with a simple example for beginners."
+    },
+    {
+        "id": "poo_0008",
+        "topic": "overriding",
+        "type": "comparison",
+        "question": "Compare overriding with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0009",
+        "topic": "interfaces",
+        "type": "practice",
+        "question": "Give a practical exercise about interfaces."
+    },
+    {
+        "id": "poo_0010",
+        "topic": "class",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates class in Poo."
+    },
+    {
+        "id": "poo_0011",
+        "topic": "object",
+        "type": "definition",
+        "question": "What is the definition of object in Poo?"
+    },
+    {
+        "id": "poo_0012",
+        "topic": "inheritance",
+        "type": "explanation",
+        "question": "Explain inheritance with a simple example for beginners."
+    },
+    {
+        "id": "poo_0013",
+        "topic": "polymorphism",
+        "type": "comparison",
+        "question": "Compare polymorphism with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0014",
+        "topic": "encapsulation",
+        "type": "practice",
+        "question": "Give a practical exercise about encapsulation."
+    },
+    {
+        "id": "poo_0015",
+        "topic": "abstraction",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates abstraction in Poo."
+    },
+    {
+        "id": "poo_0016",
+        "topic": "constructor",
+        "type": "definition",
+        "question": "What is the definition of constructor in Poo?"
+    },
+    {
+        "id": "poo_0017",
+        "topic": "overriding",
+        "type": "explanation",
+        "question": "Explain overriding with a simple example for beginners."
+    },
+    {
+        "id": "poo_0018",
+        "topic": "interfaces",
+        "type": "comparison",
+        "question": "Compare interfaces with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0019",
+        "topic": "class",
+        "type": "practice",
+        "question": "Give a practical exercise about class."
+    },
+    {
+        "id": "poo_0020",
+        "topic": "object",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates object in Poo."
+    },
+    {
+        "id": "poo_0021",
+        "topic": "inheritance",
+        "type": "definition",
+        "question": "What is the definition of inheritance in Poo?"
+    },
+    {
+        "id": "poo_0022",
+        "topic": "polymorphism",
+        "type": "explanation",
+        "question": "Explain polymorphism with a simple example for beginners."
+    },
+    {
+        "id": "poo_0023",
+        "topic": "encapsulation",
+        "type": "comparison",
+        "question": "Compare encapsulation with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0024",
+        "topic": "abstraction",
+        "type": "practice",
+        "question": "Give a practical exercise about abstraction."
+    },
+    {
+        "id": "poo_0025",
+        "topic": "constructor",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates constructor in Poo."
+    },
+    {
+        "id": "poo_0026",
+        "topic": "overriding",
+        "type": "definition",
+        "question": "What is the definition of overriding in Poo?"
+    },
+    {
+        "id": "poo_0027",
+        "topic": "interfaces",
+        "type": "explanation",
+        "question": "Explain interfaces with a simple example for beginners."
+    },
+    {
+        "id": "poo_0028",
+        "topic": "class",
+        "type": "comparison",
+        "question": "Compare class with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0029",
+        "topic": "object",
+        "type": "practice",
+        "question": "Give a practical exercise about object."
+    },
+    {
+        "id": "poo_0030",
+        "topic": "inheritance",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates inheritance in Poo."
+    },
+    {
+        "id": "poo_0031",
+        "topic": "polymorphism",
+        "type": "definition",
+        "question": "What is the definition of polymorphism in Poo?"
+    },
+    {
+        "id": "poo_0032",
+        "topic": "encapsulation",
+        "type": "explanation",
+        "question": "Explain encapsulation with a simple example for beginners."
+    },
+    {
+        "id": "poo_0033",
+        "topic": "abstraction",
+        "type": "comparison",
+        "question": "Compare abstraction with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0034",
+        "topic": "constructor",
+        "type": "practice",
+        "question": "Give a practical exercise about constructor."
+    },
+    {
+        "id": "poo_0035",
+        "topic": "overriding",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates overriding in Poo."
+    },
+    {
+        "id": "poo_0036",
+        "topic": "interfaces",
+        "type": "definition",
+        "question": "What is the definition of interfaces in Poo?"
+    },
+    {
+        "id": "poo_0037",
+        "topic": "class",
+        "type": "explanation",
+        "question": "Explain class with a simple example for beginners."
+    },
+    {
+        "id": "poo_0038",
+        "topic": "object",
+        "type": "comparison",
+        "question": "Compare object with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0039",
+        "topic": "inheritance",
+        "type": "practice",
+        "question": "Give a practical exercise about inheritance."
+    },
+    {
+        "id": "poo_0040",
+        "topic": "polymorphism",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates polymorphism in Poo."
+    },
+    {
+        "id": "poo_0041",
+        "topic": "encapsulation",
+        "type": "definition",
+        "question": "What is the definition of encapsulation in Poo?"
+    },
+    {
+        "id": "poo_0042",
+        "topic": "abstraction",
+        "type": "explanation",
+        "question": "Explain abstraction with a simple example for beginners."
+    },
+    {
+        "id": "poo_0043",
+        "topic": "constructor",
+        "type": "comparison",
+        "question": "Compare constructor with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0044",
+        "topic": "overriding",
+        "type": "practice",
+        "question": "Give a practical exercise about overriding."
+    },
+    {
+        "id": "poo_0045",
+        "topic": "interfaces",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates interfaces in Poo."
+    },
+    {
+        "id": "poo_0046",
+        "topic": "class",
+        "type": "definition",
+        "question": "What is the definition of class in Poo?"
+    },
+    {
+        "id": "poo_0047",
+        "topic": "object",
+        "type": "explanation",
+        "question": "Explain object with a simple example for beginners."
+    },
+    {
+        "id": "poo_0048",
+        "topic": "inheritance",
+        "type": "comparison",
+        "question": "Compare inheritance with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0049",
+        "topic": "polymorphism",
+        "type": "practice",
+        "question": "Give a practical exercise about polymorphism."
+    },
+    {
+        "id": "poo_0050",
+        "topic": "encapsulation",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates encapsulation in Poo."
+    },
+    {
+        "id": "poo_0051",
+        "topic": "abstraction",
+        "type": "definition",
+        "question": "What is the definition of abstraction in Poo?"
+    },
+    {
+        "id": "poo_0052",
+        "topic": "constructor",
+        "type": "explanation",
+        "question": "Explain constructor with a simple example for beginners."
+    },
+    {
+        "id": "poo_0053",
+        "topic": "overriding",
+        "type": "comparison",
+        "question": "Compare overriding with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0054",
+        "topic": "interfaces",
+        "type": "practice",
+        "question": "Give a practical exercise about interfaces."
+    },
+    {
+        "id": "poo_0055",
+        "topic": "class",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates class in Poo."
+    },
+    {
+        "id": "poo_0056",
+        "topic": "object",
+        "type": "definition",
+        "question": "What is the definition of object in Poo?"
+    },
+    {
+        "id": "poo_0057",
+        "topic": "inheritance",
+        "type": "explanation",
+        "question": "Explain inheritance with a simple example for beginners."
+    },
+    {
+        "id": "poo_0058",
+        "topic": "polymorphism",
+        "type": "comparison",
+        "question": "Compare polymorphism with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0059",
+        "topic": "encapsulation",
+        "type": "practice",
+        "question": "Give a practical exercise about encapsulation."
+    },
+    {
+        "id": "poo_0060",
+        "topic": "abstraction",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates abstraction in Poo."
+    },
+    {
+        "id": "poo_0061",
+        "topic": "constructor",
+        "type": "definition",
+        "question": "What is the definition of constructor in Poo?"
+    },
+    {
+        "id": "poo_0062",
+        "topic": "overriding",
+        "type": "explanation",
+        "question": "Explain overriding with a simple example for beginners."
+    },
+    {
+        "id": "poo_0063",
+        "topic": "interfaces",
+        "type": "comparison",
+        "question": "Compare interfaces with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0064",
+        "topic": "class",
+        "type": "practice",
+        "question": "Give a practical exercise about class."
+    },
+    {
+        "id": "poo_0065",
+        "topic": "object",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates object in Poo."
+    },
+    {
+        "id": "poo_0066",
+        "topic": "inheritance",
+        "type": "definition",
+        "question": "What is the definition of inheritance in Poo?"
+    },
+    {
+        "id": "poo_0067",
+        "topic": "polymorphism",
+        "type": "explanation",
+        "question": "Explain polymorphism with a simple example for beginners."
+    },
+    {
+        "id": "poo_0068",
+        "topic": "encapsulation",
+        "type": "comparison",
+        "question": "Compare encapsulation with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0069",
+        "topic": "abstraction",
+        "type": "practice",
+        "question": "Give a practical exercise about abstraction."
+    },
+    {
+        "id": "poo_0070",
+        "topic": "constructor",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates constructor in Poo."
+    },
+    {
+        "id": "poo_0071",
+        "topic": "overriding",
+        "type": "definition",
+        "question": "What is the definition of overriding in Poo?"
+    },
+    {
+        "id": "poo_0072",
+        "topic": "interfaces",
+        "type": "explanation",
+        "question": "Explain interfaces with a simple example for beginners."
+    },
+    {
+        "id": "poo_0073",
+        "topic": "class",
+        "type": "comparison",
+        "question": "Compare class with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0074",
+        "topic": "object",
+        "type": "practice",
+        "question": "Give a practical exercise about object."
+    },
+    {
+        "id": "poo_0075",
+        "topic": "inheritance",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates inheritance in Poo."
+    },
+    {
+        "id": "poo_0076",
+        "topic": "polymorphism",
+        "type": "definition",
+        "question": "What is the definition of polymorphism in Poo?"
+    },
+    {
+        "id": "poo_0077",
+        "topic": "encapsulation",
+        "type": "explanation",
+        "question": "Explain encapsulation with a simple example for beginners."
+    },
+    {
+        "id": "poo_0078",
+        "topic": "abstraction",
+        "type": "comparison",
+        "question": "Compare abstraction with another similar concept in Poo."
+    },
+    {
+        "id": "poo_0079",
+        "topic": "constructor",
+        "type": "practice",
+        "question": "Give a practical exercise about constructor."
+    },
+    {
+        "id": "poo_0080",
+        "topic": "overriding",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates overriding in Poo."
+    }
+]

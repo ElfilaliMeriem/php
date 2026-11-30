@@ -1,0 +1,722 @@
+[
+    {
+        "id": "sql_0001",
+        "topic": "select",
+        "type": "definition",
+        "question": "What is the definition of select in Sql?"
+    },
+    {
+        "id": "sql_0002",
+        "topic": "where",
+        "type": "explanation",
+        "question": "Explain where with a simple example for beginners."
+    },
+    {
+        "id": "sql_0003",
+        "topic": "join",
+        "type": "comparison",
+        "question": "Compare join with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0004",
+        "topic": "group by",
+        "type": "practice",
+        "question": "Give a practical exercise about group by."
+    },
+    {
+        "id": "sql_0005",
+        "topic": "having",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates having in Sql."
+    },
+    {
+        "id": "sql_0006",
+        "topic": "order by",
+        "type": "definition",
+        "question": "What is the definition of order by in Sql?"
+    },
+    {
+        "id": "sql_0007",
+        "topic": "insert",
+        "type": "explanation",
+        "question": "Explain insert with a simple example for beginners."
+    },
+    {
+        "id": "sql_0008",
+        "topic": "update",
+        "type": "comparison",
+        "question": "Compare update with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0009",
+        "topic": "delete",
+        "type": "practice",
+        "question": "Give a practical exercise about delete."
+    },
+    {
+        "id": "sql_0010",
+        "topic": "subquery",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates subquery in Sql."
+    },
+    {
+        "id": "sql_0011",
+        "topic": "cte",
+        "type": "definition",
+        "question": "What is the definition of cte in Sql?"
+    },
+    {
+        "id": "sql_0012",
+        "topic": "window functions",
+        "type": "explanation",
+        "question": "Explain window functions with a simple example for beginners."
+    },
+    {
+        "id": "sql_0013",
+        "topic": "select",
+        "type": "comparison",
+        "question": "Compare select with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0014",
+        "topic": "where",
+        "type": "practice",
+        "question": "Give a practical exercise about where."
+    },
+    {
+        "id": "sql_0015",
+        "topic": "join",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates join in Sql."
+    },
+    {
+        "id": "sql_0016",
+        "topic": "group by",
+        "type": "definition",
+        "question": "What is the definition of group by in Sql?"
+    },
+    {
+        "id": "sql_0017",
+        "topic": "having",
+        "type": "explanation",
+        "question": "Explain having with a simple example for beginners."
+    },
+    {
+        "id": "sql_0018",
+        "topic": "order by",
+        "type": "comparison",
+        "question": "Compare order by with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0019",
+        "topic": "insert",
+        "type": "practice",
+        "question": "Give a practical exercise about insert."
+    },
+    {
+        "id": "sql_0020",
+        "topic": "update",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates update in Sql."
+    },
+    {
+        "id": "sql_0021",
+        "topic": "delete",
+        "type": "definition",
+        "question": "What is the definition of delete in Sql?"
+    },
+    {
+        "id": "sql_0022",
+        "topic": "subquery",
+        "type": "explanation",
+        "question": "Explain subquery with a simple example for beginners."
+    },
+    {
+        "id": "sql_0023",
+        "topic": "cte",
+        "type": "comparison",
+        "question": "Compare cte with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0024",
+        "topic": "window functions",
+        "type": "practice",
+        "question": "Give a practical exercise about window functions."
+    },
+    {
+        "id": "sql_0025",
+        "topic": "select",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates select in Sql."
+    },
+    {
+        "id": "sql_0026",
+        "topic": "where",
+        "type": "definition",
+        "question": "What is the definition of where in Sql?"
+    },
+    {
+        "id": "sql_0027",
+        "topic": "join",
+        "type": "explanation",
+        "question": "Explain join with a simple example for beginners."
+    },
+    {
+        "id": "sql_0028",
+        "topic": "group by",
+        "type": "comparison",
+        "question": "Compare group by with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0029",
+        "topic": "having",
+        "type": "practice",
+        "question": "Give a practical exercise about having."
+    },
+    {
+        "id": "sql_0030",
+        "topic": "order by",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates order by in Sql."
+    },
+    {
+        "id": "sql_0031",
+        "topic": "insert",
+        "type": "definition",
+        "question": "What is the definition of insert in Sql?"
+    },
+    {
+        "id": "sql_0032",
+        "topic": "update",
+        "type": "explanation",
+        "question": "Explain update with a simple example for beginners."
+    },
+    {
+        "id": "sql_0033",
+        "topic": "delete",
+        "type": "comparison",
+        "question": "Compare delete with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0034",
+        "topic": "subquery",
+        "type": "practice",
+        "question": "Give a practical exercise about subquery."
+    },
+    {
+        "id": "sql_0035",
+        "topic": "cte",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates cte in Sql."
+    },
+    {
+        "id": "sql_0036",
+        "topic": "window functions",
+        "type": "definition",
+        "question": "What is the definition of window functions in Sql?"
+    },
+    {
+        "id": "sql_0037",
+        "topic": "select",
+        "type": "explanation",
+        "question": "Explain select with a simple example for beginners."
+    },
+    {
+        "id": "sql_0038",
+        "topic": "where",
+        "type": "comparison",
+        "question": "Compare where with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0039",
+        "topic": "join",
+        "type": "practice",
+        "question": "Give a practical exercise about join."
+    },
+    {
+        "id": "sql_0040",
+        "topic": "group by",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates group by in Sql."
+    },
+    {
+        "id": "sql_0041",
+        "topic": "having",
+        "type": "definition",
+        "question": "What is the definition of having in Sql?"
+    },
+    {
+        "id": "sql_0042",
+        "topic": "order by",
+        "type": "explanation",
+        "question": "Explain order by with a simple example for beginners."
+    },
+    {
+        "id": "sql_0043",
+        "topic": "insert",
+        "type": "comparison",
+        "question": "Compare insert with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0044",
+        "topic": "update",
+        "type": "practice",
+        "question": "Give a practical exercise about update."
+    },
+    {
+        "id": "sql_0045",
+        "topic": "delete",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates delete in Sql."
+    },
+    {
+        "id": "sql_0046",
+        "topic": "subquery",
+        "type": "definition",
+        "question": "What is the definition of subquery in Sql?"
+    },
+    {
+        "id": "sql_0047",
+        "topic": "cte",
+        "type": "explanation",
+        "question": "Explain cte with a simple example for beginners."
+    },
+    {
+        "id": "sql_0048",
+        "topic": "window functions",
+        "type": "comparison",
+        "question": "Compare window functions with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0049",
+        "topic": "select",
+        "type": "practice",
+        "question": "Give a practical exercise about select."
+    },
+    {
+        "id": "sql_0050",
+        "topic": "where",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates where in Sql."
+    },
+    {
+        "id": "sql_0051",
+        "topic": "join",
+        "type": "definition",
+        "question": "What is the definition of join in Sql?"
+    },
+    {
+        "id": "sql_0052",
+        "topic": "group by",
+        "type": "explanation",
+        "question": "Explain group by with a simple example for beginners."
+    },
+    {
+        "id": "sql_0053",
+        "topic": "having",
+        "type": "comparison",
+        "question": "Compare having with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0054",
+        "topic": "order by",
+        "type": "practice",
+        "question": "Give a practical exercise about order by."
+    },
+    {
+        "id": "sql_0055",
+        "topic": "insert",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates insert in Sql."
+    },
+    {
+        "id": "sql_0056",
+        "topic": "update",
+        "type": "definition",
+        "question": "What is the definition of update in Sql?"
+    },
+    {
+        "id": "sql_0057",
+        "topic": "delete",
+        "type": "explanation",
+        "question": "Explain delete with a simple example for beginners."
+    },
+    {
+        "id": "sql_0058",
+        "topic": "subquery",
+        "type": "comparison",
+        "question": "Compare subquery with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0059",
+        "topic": "cte",
+        "type": "practice",
+        "question": "Give a practical exercise about cte."
+    },
+    {
+        "id": "sql_0060",
+        "topic": "window functions",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates window functions in Sql."
+    },
+    {
+        "id": "sql_0061",
+        "topic": "select",
+        "type": "definition",
+        "question": "What is the definition of select in Sql?"
+    },
+    {
+        "id": "sql_0062",
+        "topic": "where",
+        "type": "explanation",
+        "question": "Explain where with a simple example for beginners."
+    },
+    {
+        "id": "sql_0063",
+        "topic": "join",
+        "type": "comparison",
+        "question": "Compare join with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0064",
+        "topic": "group by",
+        "type": "practice",
+        "question": "Give a practical exercise about group by."
+    },
+    {
+        "id": "sql_0065",
+        "topic": "having",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates having in Sql."
+    },
+    {
+        "id": "sql_0066",
+        "topic": "order by",
+        "type": "definition",
+        "question": "What is the definition of order by in Sql?"
+    },
+    {
+        "id": "sql_0067",
+        "topic": "insert",
+        "type": "explanation",
+        "question": "Explain insert with a simple example for beginners."
+    },
+    {
+        "id": "sql_0068",
+        "topic": "update",
+        "type": "comparison",
+        "question": "Compare update with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0069",
+        "topic": "delete",
+        "type": "practice",
+        "question": "Give a practical exercise about delete."
+    },
+    {
+        "id": "sql_0070",
+        "topic": "subquery",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates subquery in Sql."
+    },
+    {
+        "id": "sql_0071",
+        "topic": "cte",
+        "type": "definition",
+        "question": "What is the definition of cte in Sql?"
+    },
+    {
+        "id": "sql_0072",
+        "topic": "window functions",
+        "type": "explanation",
+        "question": "Explain window functions with a simple example for beginners."
+    },
+    {
+        "id": "sql_0073",
+        "topic": "select",
+        "type": "comparison",
+        "question": "Compare select with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0074",
+        "topic": "where",
+        "type": "practice",
+        "question": "Give a practical exercise about where."
+    },
+    {
+        "id": "sql_0075",
+        "topic": "join",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates join in Sql."
+    },
+    {
+        "id": "sql_0076",
+        "topic": "group by",
+        "type": "definition",
+        "question": "What is the definition of group by in Sql?"
+    },
+    {
+        "id": "sql_0077",
+        "topic": "having",
+        "type": "explanation",
+        "question": "Explain having with a simple example for beginners."
+    },
+    {
+        "id": "sql_0078",
+        "topic": "order by",
+        "type": "comparison",
+        "question": "Compare order by with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0079",
+        "topic": "insert",
+        "type": "practice",
+        "question": "Give a practical exercise about insert."
+    },
+    {
+        "id": "sql_0080",
+        "topic": "update",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates update in Sql."
+    },
+    {
+        "id": "sql_0081",
+        "topic": "delete",
+        "type": "definition",
+        "question": "What is the definition of delete in Sql?"
+    },
+    {
+        "id": "sql_0082",
+        "topic": "subquery",
+        "type": "explanation",
+        "question": "Explain subquery with a simple example for beginners."
+    },
+    {
+        "id": "sql_0083",
+        "topic": "cte",
+        "type": "comparison",
+        "question": "Compare cte with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0084",
+        "topic": "window functions",
+        "type": "practice",
+        "question": "Give a practical exercise about window functions."
+    },
+    {
+        "id": "sql_0085",
+        "topic": "select",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates select in Sql."
+    },
+    {
+        "id": "sql_0086",
+        "topic": "where",
+        "type": "definition",
+        "question": "What is the definition of where in Sql?"
+    },
+    {
+        "id": "sql_0087",
+        "topic": "join",
+        "type": "explanation",
+        "question": "Explain join with a simple example for beginners."
+    },
+    {
+        "id": "sql_0088",
+        "topic": "group by",
+        "type": "comparison",
+        "question": "Compare group by with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0089",
+        "topic": "having",
+        "type": "practice",
+        "question": "Give a practical exercise about having."
+    },
+    {
+        "id": "sql_0090",
+        "topic": "order by",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates order by in Sql."
+    },
+    {
+        "id": "sql_0091",
+        "topic": "insert",
+        "type": "definition",
+        "question": "What is the definition of insert in Sql?"
+    },
+    {
+        "id": "sql_0092",
+        "topic": "update",
+        "type": "explanation",
+        "question": "Explain update with a simple example for beginners."
+    },
+    {
+        "id": "sql_0093",
+        "topic": "delete",
+        "type": "comparison",
+        "question": "Compare delete with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0094",
+        "topic": "subquery",
+        "type": "practice",
+        "question": "Give a practical exercise about subquery."
+    },
+    {
+        "id": "sql_0095",
+        "topic": "cte",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates cte in Sql."
+    },
+    {
+        "id": "sql_0096",
+        "topic": "window functions",
+        "type": "definition",
+        "question": "What is the definition of window functions in Sql?"
+    },
+    {
+        "id": "sql_0097",
+        "topic": "select",
+        "type": "explanation",
+        "question": "Explain select with a simple example for beginners."
+    },
+    {
+        "id": "sql_0098",
+        "topic": "where",
+        "type": "comparison",
+        "question": "Compare where with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0099",
+        "topic": "join",
+        "type": "practice",
+        "question": "Give a practical exercise about join."
+    },
+    {
+        "id": "sql_0100",
+        "topic": "group by",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates group by in Sql."
+    },
+    {
+        "id": "sql_0101",
+        "topic": "having",
+        "type": "definition",
+        "question": "What is the definition of having in Sql?"
+    },
+    {
+        "id": "sql_0102",
+        "topic": "order by",
+        "type": "explanation",
+        "question": "Explain order by with a simple example for beginners."
+    },
+    {
+        "id": "sql_0103",
+        "topic": "insert",
+        "type": "comparison",
+        "question": "Compare insert with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0104",
+        "topic": "update",
+        "type": "practice",
+        "question": "Give a practical exercise about update."
+    },
+    {
+        "id": "sql_0105",
+        "topic": "delete",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates delete in Sql."
+    },
+    {
+        "id": "sql_0106",
+        "topic": "subquery",
+        "type": "definition",
+        "question": "What is the definition of subquery in Sql?"
+    },
+    {
+        "id": "sql_0107",
+        "topic": "cte",
+        "type": "explanation",
+        "question": "Explain cte with a simple example for beginners."
+    },
+    {
+        "id": "sql_0108",
+        "topic": "window functions",
+        "type": "comparison",
+        "question": "Compare window functions with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0109",
+        "topic": "select",
+        "type": "practice",
+        "question": "Give a practical exercise about select."
+    },
+    {
+        "id": "sql_0110",
+        "topic": "where",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates where in Sql."
+    },
+    {
+        "id": "sql_0111",
+        "topic": "join",
+        "type": "definition",
+        "question": "What is the definition of join in Sql?"
+    },
+    {
+        "id": "sql_0112",
+        "topic": "group by",
+        "type": "explanation",
+        "question": "Explain group by with a simple example for beginners."
+    },
+    {
+        "id": "sql_0113",
+        "topic": "having",
+        "type": "comparison",
+        "question": "Compare having with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0114",
+        "topic": "order by",
+        "type": "practice",
+        "question": "Give a practical exercise about order by."
+    },
+    {
+        "id": "sql_0115",
+        "topic": "insert",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates insert in Sql."
+    },
+    {
+        "id": "sql_0116",
+        "topic": "update",
+        "type": "definition",
+        "question": "What is the definition of update in Sql?"
+    },
+    {
+        "id": "sql_0117",
+        "topic": "delete",
+        "type": "explanation",
+        "question": "Explain delete with a simple example for beginners."
+    },
+    {
+        "id": "sql_0118",
+        "topic": "subquery",
+        "type": "comparison",
+        "question": "Compare subquery with another similar concept in Sql."
+    },
+    {
+        "id": "sql_0119",
+        "topic": "cte",
+        "type": "practice",
+        "question": "Give a practical exercise about cte."
+    },
+    {
+        "id": "sql_0120",
+        "topic": "window functions",
+        "type": "code_request",
+        "question": "Write a code snippet that demonstrates window functions in Sql."
+    }
+]

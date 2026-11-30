@@ -1,0 +1,30 @@
+{
+    "subject": "Database",
+    "lessons": [
+        {
+            "lesson_id": 1,
+            "lesson_title": "Introduction to Databases",
+            "lesson_explanation": "Introduction to Databases is a core topic in Database.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Introduction to Databases lets you write cleaner code.\n\nParagraph 3: Real-world example: Introduction to Databases is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Introduction to Databases."
+        },
+        {
+            "lesson_id": 2,
+            "lesson_title": "Relational Model",
+            "lesson_explanation": "Relational Model is a core topic in Database.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Relational Model lets you write cleaner code.\n\nParagraph 3: Real-world example: Relational Model is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Relational Model."
+        },
+        {
+            "lesson_id": 3,
+            "lesson_title": "ER Diagrams",
+            "lesson_explanation": "ER Diagrams is a core topic in Database.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding ER Diagrams lets you write cleaner code.\n\nParagraph 3: Real-world example: ER Diagrams is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of ER Diagrams."
+        },
+        {
+            "lesson_id": 4,
+            "lesson_title": "Normalization",
+            "lesson_explanation": "Normalization is a core topic in Database.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Normalization lets you write cleaner code.\n\nParagraph 3: Real-world example: Normalization is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Normalization."
+        },
+        {
+            "lesson_id": 5,
+            "lesson_title": "Database Design",
+            "lesson_explanation": "Database Design is a core topic in Database.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Database Design lets you write cleaner code.\n\nParagraph 3: Real-world example: Database Design is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Database Design."
+        }
+    ]
+}

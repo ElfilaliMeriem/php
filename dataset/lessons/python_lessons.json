@@ -1,0 +1,30 @@
+{
+    "subject": "Python",
+    "lessons": [
+        {
+            "lesson_id": 1,
+            "lesson_title": "Introduction to Python",
+            "lesson_explanation": "Python is a high-level, interpreted programming language created by Guido van Rossum.\n\nIt is famous for its simple, English-like syntax – perfect for beginners.\n\nPython can be used for web development, data science, automation, and AI.\n\nYou install Python from python.org and run code in IDLE or VS Code.\n\nFirst program: print('Hello, World!')\n\nPython emphasizes readability and has a huge community."
+        },
+        {
+            "lesson_id": 2,
+            "lesson_title": "Variables and Data Types",
+            "lesson_explanation": "Variables and Data Types is a core topic in Python.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Variables and Data Types lets you write cleaner code.\n\nParagraph 3: Real-world example: Variables and Data Types is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Variables and Data Types."
+        },
+        {
+            "lesson_id": 3,
+            "lesson_title": "Control Flow",
+            "lesson_explanation": "Control Flow is a core topic in Python.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Control Flow lets you write cleaner code.\n\nParagraph 3: Real-world example: Control Flow is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Control Flow."
+        },
+        {
+            "lesson_id": 4,
+            "lesson_title": "Functions",
+            "lesson_explanation": "Functions is a core topic in Python.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Functions lets you write cleaner code.\n\nParagraph 3: Real-world example: Functions is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Functions."
+        },
+        {
+            "lesson_id": 5,
+            "lesson_title": "Lists and Dictionaries",
+            "lesson_explanation": "Lists and Dictionaries is a core topic in Python.\n\nParagraph 1: Beginners start here because it builds the foundation.\n\nParagraph 2: Understanding Lists and Dictionaries lets you write cleaner code.\n\nParagraph 3: Real-world example: Lists and Dictionaries is used in apps you use daily.\n\nParagraph 4: Common mistakes new students make and how to avoid them.\n\nParagraph 5: Practice exercise at the end of the lesson.\n\nParagraph 6: Summary – you now know the essentials of Lists and Dictionaries."
+        }
+    ]
+}

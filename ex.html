@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Ajouter un produit:</h2>
+    <form action="" method="post">
+        <label for="c">CIN:</label>
+        <input type="text" name="cin" id="c">
+        <label for="n">Nom:</label>
+        <input type="text" name="nom" id="n">
+        <label for="e">Email:</label>
+        <input type="text" name="email" id="e">
+        <label for="t">Tel:</label>
+        <input type="text" name="tel" id="t">
+        <label for="m">Mode de passe:</label>
+        <input type="text" name="mode" id="m">
+        <label for="t">Comfirmation de mode de passe:</label>
+        <input type="text" name="tel" id="t">
+        <input type="submit" value="valider" name="valider">
+    </form>
+    <fieldset>
+        <legend>Indique un critére de recherche:</legend>
+        <pre>
+    <input type="radio" name="recherche" id="rech" value="Réference"><label for="rech">Réference</label>  <input type="radio" name="recherche" id="rech" value="Quantite"><label for="rech">Quantite</label>
+    <input type="radio" name="recherche" id="rech" value="Désignation"><label for="rech">Désignation</label>  <input type="radio" name="recherche" id="rech" value="Prix"><label for="rech">Prix</label>
+    <input type="radio" name="recherche" id="rech" value="Date Creation"><label for="rech">Dte Creation</label>
+    <input type="search" name="rechercheProduit"> <input type="submit" value="rechercher">
+        </pre>
+    </fieldset>
+</body>
+</html>
